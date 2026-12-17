@@ -3,254 +3,114 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dhruv Srivastava | Aerospace Portfolio</title>
-  <meta name="description" content="Aerospace, structures, composites, simulation, and building things end-to-end." />
+  <title>Dhruv Srivastava</title>
+  <meta name="description" content="Aerospace engineering at UT Austin. Structures and composites: designed, built and tested." />
+  <meta name="theme-color" content="#0d1b2e" />
 
-  <meta property="og:title" content="Dhruv Srivastava | Aerospace Portfolio" />
-  <meta property="og:description" content="Aerospace, structures, composites, simulation, and building things end-to-end." />
+  <meta property="og:title" content="Dhruv Srivastava" />
+  <meta property="og:description" content="Aerospace engineering at UT Austin. Structures and composites: designed, built and tested." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/og.png" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-  <!-- Background layers -->
-  <div class="bg stars" aria-hidden="true"></div>
-  <div class="bg blueprint" aria-hidden="true"></div>
-  <div class="bg vignette" aria-hidden="true"></div>
+  <div class="wrap">
 
-  <header class="header">
-    <nav class="nav container">
-      <a class="brand" href="#top" aria-label="Home">
-        <span class="brandMark">DS</span>
-        <!-- this used to say flight deck, idk what to put in it rn tho lol::: -->
-        <span class="brandText"></span>
-      </a>
+    <header class="top">
+      <span class="name">Dhruv Srivastava</span>
+      <a class="quiet" href="assets/pdfs/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+    </header>
 
-      <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">
-        Menu
-      </button>
+    <main>
+      <section class="hero">
+        <h1 class="display">Structures &amp; composites.<br />Designed, built, and tested.</h1>
 
-      <div class="links" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#experience">Experiences</a>
-        <a href="#education">Education</a>
-        <a href="pages/lhr.html">Longhorn Racing</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#blog">Blog</a>
-        <a class="cta" href="#contact">Contact</a>
-      </div>
-    </nav>
-
-    <div class="mobileMenu container" id="mobileMenu" hidden>
-      <a href="#about">About</a>
-      <a href="#experience">Experiences</a>
-      <a href="#education">Education</a>
-      <a href="pages/lhr.html">Longhorn Racing</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#blog">Blog</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </header>
-
-  <main id="top" class="container main">
-    <!-- Hero -->
-    <section class="hero panel">
-      <p class="kicker">Aerospace • Structures • Composites • Simulation • Mechanical Design • Systems</p>
-      <h1 class="title">Dhruv Srivastava</h1>
-      <p class="subtitle">
-        This portfolio website is still WIP, please let me know if you find any bugs! Updated Jan. 5, 2026.
-      </p>
-
-      <div class="heroActions">
-        <a class="btn" href="#projects">View Projects</a>
-        <a class="btn accent" href="#contact">Contact</a>
-        <!-- Optional: host resume in assets/resume.pdf -->
-        <a class="btn ghost" href="assets/pdfs/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
-      </div>
-
-      
-    </section>
-
-    <!-- Sections -->
-    <section id="about" class="panel section">
-      <div class="sectionHead">
-        <h2>About</h2>
-        <p class="muted">High Level Summary</p>
-      </div>
-      <p class="muted">
-        I am an aerospace engineering undergraduate focused on structures and composite systems.
-I design and build carbon-fiber components, develop tooling, and validate performance through simulation and testing.
-My work spans end-to-end engineering, from concept development to manufacturing and iteration.
-I have applied this workflow in Formula SAE, undergraduate research, and industry internships.
-I am targeting structures, composites, and mechanical design roles in aerospace and advanced hardware engineering.
-      </p>
-    </section>
-
-    <section id="experience" class="panel section">
-      <div class="sectionHead">
-        <h2>Experience</h2>
-        <p class="muted">Internships, research, leadership.</p>
-      </div>
-<!-- start of card -->
-      <div class="cards">
-        <article class="card">
-          <h3>Corning Optical Connectivity — Mechanical Development Intern</h3>
-          <p class="muted">Testing • GD&amp;T • DFM • Validation</p>
-          <ul>
-            <li>Lorem Ipsum. Click on Details to view my technical report! </li>
-            <div class="projectLinks">
-   <a class="detailsBtn" href="pages/corning.html">
-  Details →
-</a>
-  </div>
-          </ul>
-        </article>
-<!-- end of card -->
- <div class="cards">
-        <article class="card">
-          <h3>Longhorn Racing - Composites System lead</h3>
-          <p class="muted">Testing • GD&amp;T • DFM • Validation</p>
-          <ul>
-              <li>Lorem Ipsum. Click on Details to view my design reviews! </li>
-
-            <div class="projectLinks">
-   <a class="detailsBtn" href="pages/lhr.html">
-  Details →
-</a>
-  </div>
-          </ul>
-        </article>
-
-        <article class="card">
-          <h3>Undergraduate Research — Structural Engineering</h3>
-          <p class="muted">Simulation • Modeling • Analysis</p>
-          <ul>
-            <li>Lorem ipsum.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="education" class="panel section">
-      <div class="sectionHead">
-        <h2>Education</h2>
-        <p class="muted">UT Austin • Coursework • Focus</p>
-      </div>
-
-      <div class="cards">
-        <article class="card">
-          <h3>University of Texas at Austin — BS Aerospace Engineering</h3>
-          <p class="muted">Key areas: structures, dynamics, composites, computing.</p>
-          <p class="muted">relevant coursework, awards. Lorem ipsum.</p>
-        </article>
-
-        
-
-      <article class="card">
-          <h3>Univ. Poli. Valencia — UTexas Global Study Abroad</h3>
-          <p class="muted">Simulation • Modeling • Analysis</p>
-          <ul>
-            <li>Lorem ipsum.</li>
-          </ul>
-        </article>
-      </div>
-
-        
-
-     
-        
-
-      
-    </section>
-
-    
-
-    <section id="skills" class="panel section">
-      <div class="sectionHead">
-        <h2>Skills</h2>
-        <p class="muted">Tools, methods, and systems you can execute.</p>
-      </div>
-      <div class="tags" id="skillsTags"></div>
-    </section>
-
-    <section id="projects" class="panel section">
-      <div class="sectionHead">
-        <h2>Project Portfolio</h2>
-        <p class="muted">My Best Work</p>
-      </div>
-
-      <div class="filterRow">
-        <button class="chip active" data-filter="all">All</button>
-        <button class="chip" data-filter="structures">Structures</button>
-        <button class="chip" data-filter="composites">Composites</button>
-        <button class="chip" data-filter="embedded">Embedded</button>
-        <button class="chip" data-filter="software">Software</button>
-      </div>
-
-      <div class="grid" id="projectGrid"></div>
-    </section>
-
-    <section id="blog" class="panel section">
-      <div class="sectionHead">
-        <h2>Blog</h2>
-        <p class="muted">Unsolicited advice</p>
-      </div>
-
-      <div class="cards">
-        <article class="card">
-          <h3>Post Title Placeholder</h3>
-          <p class="muted">Adding a blog later!.</p>
-          <a class="link" href="#" target="_blank" rel="noreferrer">Read →</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="panel section">
-      <div class="sectionHead">
-        <h2>Contact</h2>
-        <p class="muted">Feel free to contact me!</p>
-      </div>
-
-      <div class="contactGrid">
-        <div class="card">
-          <h3>Links</h3>
-          <p class="muted">
-            Email: <a class="link" href="mailto:dhruv360cs@gmail.com">dhruv360cs@gmail.com</a><br/>
-            LinkedIn: <a class="link" href="https://www.linkedin.com/in/dhruv360/" target="_blank" rel="noreferrer">linkedin.com/in/dhruv360</a><br/>
-            GitHub: <a class="link" href="https://github.com/DhruvCS" target="_blank" rel="noreferrer">github.com/DhruvCS</a>
-          </p>
+        <div class="lede">
+          <p>Aerospace engineering at <strong>UT Austin</strong>. I design and build carbon-fiber components, make the tooling, and validate them through simulation and testing.</p>
+          <p>Composites system lead at <a class="u" href="pages/lhr.html">Longhorn Racing</a>. Previously mechanical development at <a class="u" href="pages/corning.html">Corning</a>.</p>
+          <p>Looking for structures, composites, and mechanical design roles in aerospace and advanced hardware.</p>
         </div>
 
-        <form class="card" id="contactForm">
-          <h3>Quick Message</h3>
-          <p class="muted">Email Me!</p>
+        <ul class="linkrow">
+          <li><a href="mailto:dhruv360cs@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/dhruv360/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/DhruvCS" target="_blank" rel="noreferrer">GitHub</a></li>
+          <li><a href="assets/pdfs/resume.pdf" target="_blank" rel="noreferrer">Resume</a></li>
+        </ul>
+      </section>
 
-          <label>
-            <span>Name</span>
-            <input type="text" id="name" placeholder="Your name" required />
-          </label>
+      <section class="section" id="experience">
+        <h2>Experience</h2>
+        <ul class="entries">
+          <li class="entry">
+            <a href="pages/lhr.html">
+              <span><span class="role">Composites System Lead</span> <span class="org">· Longhorn Racing</span></span>
+              <span class="when">5/25 – Present</span>
+              <span class="note">Composite structures for the combustion car, from design reviews to manufacturing. <span class="go">Design reviews →</span></span>
+            </a>
+          </li>
+          <li class="entry">
+            <div>
+              <span><span class="role">Composites R&amp;D Intern</span> <span class="org">· Hybron</span></span>
+              <span class="when">5/26 – 8/26</span>
+              <!-- TODO: one-line description, e.g. <span class="note">...</span> -->
+            </div>
+          </li>
+          <li class="entry">
+            <a href="pages/corning.html">
+              <span><span class="role">Mechanical Development Intern</span> <span class="org">· Corning Optical Connectivity</span></span>
+              <span class="when">8/25 – 12/25</span>
+              <span class="note">R&amp;D, testing, GD&amp;T, DFM, validation. <span class="go">Technical report →</span></span>
+            </a>
+          </li>
+          <li class="entry">
+            <div>
+              <span><span class="role">Quality Engineering Intern</span> <span class="org">· Ace Thermal Systems</span></span>
+              <span class="when">6/25 – 8/25</span>
+              <!-- TODO: one-line description, e.g. <span class="note">...</span> -->
+            </div>
+          </li>
+          <li class="entry">
+            <div>
+              <span><span class="role">Undergraduate Researcher</span> <span class="org">· Structural Engineering</span></span>
+              <span class="when"></span>
+              <span class="note">Simulation, modeling, and analysis.</span>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-          <label>
-            <span>Message</span>
-            <textarea id="message" placeholder="What do you want to talk about?" rows="4" required></textarea>
-          </label>
+      <section class="section" id="education">
+        <h2>Education</h2>
+        <ul class="entries">
+          <li class="entry">
+            <div>
+              <span><span class="role">B.S. Aerospace Engineering</span> <span class="org">· University of Texas at Austin</span></span>
+              <span class="when"></span>
+              <span class="note">Structures, dynamics, composites, computing.</span>
+            </div>
+          </li>
+          <li class="entry">
+            <div>
+              <span><span class="role">Study Abroad</span> <span class="org">· Universitat Politècnica de València</span></span>
+              <span class="when"></span>
+              <span class="note">UTexas Global program.</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
 
-          <button class="btn accent" type="submit">Draft Email</button>
-        </form>
-      </div>
-    </section>
-
-    <footer class="footer muted">
+    <footer class="foot">
       <span>© <span id="year"></span> Dhruv Srivastava</span>
-      <span class="dot">•</span>
-      <span>Built with HTML/CSS/JS   •   Hosted on GitHub Pages</span>
+      <a href="mailto:dhruv360cs@gmail.com">dhruv360cs@gmail.com</a>
     </footer>
-  </main>
 
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
