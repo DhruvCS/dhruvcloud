@@ -213,3 +213,27 @@ strong{ color: var(--cream-strong); font-weight: 600; }
   .pdfEmbed{ height: 440px; }
   .foot{ padding-top: 88px; }
 }
+
+/* ---------- Photo gallery ---------- */
+.gallery{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 28px;
+}
+.gallery img{
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--bg-raised);
+}
+.gallery img.wide{
+  grid-column: 1 / -1;
+  aspect-ratio: 3 / 2;
+}
+@media (max-width: 640px){
+  .gallery{ grid-template-columns: 1fr; }
+  .gallery img, .gallery img.wide{ aspect-ratio: auto; height: auto; }
+}
